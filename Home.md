@@ -3,7 +3,7 @@ Glide includes async permissions parsing for fireworks, notes, particles, potion
 
 Each effect is read from permissions, matching the format `glide.effect.[event].[effect].[data]`
 
-Parsing happens on command, pre-teleport, and teleport.
+Parsing happens on glide and land, as well as while gliding.
 
 effect data can be cut off at any point, and the rest of the values will use defaults
 
